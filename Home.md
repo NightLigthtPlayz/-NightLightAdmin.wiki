@@ -19,4 +19,4 @@ Welcome To The Server <b> Official Website </b>
      The Link To Help Test The Modpack Is Down Below:
      This Link Lead To Our Discord Server   <a href="https://discord.gg/8EfBQRXz5z">Discord Link<br>
      </a>
-     This Link Lead To Our Test Modpack Download Page
+     [This Link Lead To Our Modpack Download Page](https://github.com/NightLigthtPlayz/-NightLightAdmin/wiki/Download-Page)
